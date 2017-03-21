@@ -38,5 +38,5 @@ localhost:8080/dashboard - nástěnka
 # Vyhledávání
 localhost:8080/search
 
-# komentáře
+# Komentáře
 - chybí
