@@ -11,3 +11,9 @@ localhost:8080/stars
 
 # Dashboard
 localhost:8080/dashboard
+
+# Vyhledávání
+localhost:8080/search
+
+# komentáře
+- chybí
