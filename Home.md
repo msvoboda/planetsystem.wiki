@@ -36,7 +36,7 @@ localhost:8080/stars/like?id= ? - dá like pro hvězdu
 localhost:8080/dashboard - nástěnka
 
 # Vyhledávání
-localhost:8080/search
+localhost:8080/search?search = text - vyhledávání
 
 # Komentáře
 - chybí
