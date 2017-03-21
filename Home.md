@@ -1,7 +1,7 @@
 **Planetsystem API**
 
 Instalace
-localhost:8080/initialize - inicializace dat
+**localhost:8080/initialize - inicializace dat**
 
 # Planetání systémy
 
