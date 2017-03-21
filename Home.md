@@ -14,6 +14,8 @@ localhost:8080/planets/findbyid?id= ? - vrátí planetu podle id
 
 localhost:8080/planets/findbyname?name= ? - vrátí planetu podle jména
 
+localhost:8080/planets/like?id= ? - dá like pro planetu
+
 # Hvězdy
 localhost:8080/stars - vrátí všechny hvězdy
 
