@@ -10,8 +10,16 @@ localhost:8080/systems/findbyname?name = ? - vrátí planetární systém podle 
 # Planety
 localhost:8080/planets - vrátí všechny planety
 
+localhost:8080/planets/findbyid?id= ? - vrátí planetu podle id
+
+localhost:8080/planets/findbyname?name= ? - vrátí planetu podle jména
+
 # Hvězdy
 localhost:8080/stars - vrátí všechny hvězdy
+
+localhost:8080/stars/findbyid?id= ? - vrátí hvězdu podle id
+
+localhost:8080/stars/findbyname?name= ? - vrátí hvězdu podle jména
 
 # Dashboard
 localhost:8080/dashboard - nástěnka
