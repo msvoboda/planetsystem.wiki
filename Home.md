@@ -4,7 +4,7 @@ Instalace
 
 **localhost:8080/initialize - inicializace dat**
 
-**localhost:8080/dashboard - hlavní stránka**
+**localhost:8080/dashboard?top=3 - hlavní stránka**
 
 # Planetání systémy
 
